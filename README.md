@@ -6,13 +6,17 @@ I am a Geomatics Engineering student passionate about Data Science, Machine Lear
 ## 🛠️ Tech & Tools
 - **Programming:** Python, Java
 - **Data Scince & AI:** Machine Learning, Deep Learning, Image Segmentation, SQL
-- **Engineering:** MS Office, QGIS, ESA SNAP, ArcGIS , AutoCAD, Agisoft Metashape
+- **Engineering:** MS Office, QGIS, ESA SNAP, ArcGIS , AutoCAD, Agisoft Metashape, LiDAR, Navigation Systems, GNSS/IMU integration
+HD Maps 
 
 ## 🚀 Areas of Interest
 - Python-based automation and data analytics.
 - Developing and AI agent and integrating into the systems.
-- LLM
-  
+- LLMs , RAGs and loops
+- Autonomous Self-Driving Systems
+- Precise Point Positioning (PPP)
+-Navigation and Satellite Communication
+
 ## 📫 Connect With Me
 - *LinkedIn:* [https://www.linkedin.com/in/yi%C4%9Fit-kerem-%C3%BCns%C3%BCr-360a4a250/]
 - *E-mail:* [yigitkunsur@gmail.com] [unsur22@itu.edu.tr]
