@@ -3,6 +3,9 @@
 
 I am a Geomatics Engineering student passionate about Data Science, Machine Learning, and AI Agents. I focus on technologies with data-driven AI solutions to solve complex engineering problems.
 
+In my previous work, I served as a researcher Intern in a TÜBİTAK project in the field of satellite image processing and segmentation. We used the Segformer architecture to separate desired objects in terrain regions.
+
+
 ## 🛠️ Tech & Tools
 - **Programming:** Python, Java
 - **Data Scince & AI:** Machine Learning, Deep Learning, Image Segmentation, SQL
